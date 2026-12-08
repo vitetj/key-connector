@@ -132,6 +132,52 @@
             "creationDate": "Sat, 14 Nov 2026 05:18:30 GMT",
             "ts": "Sat, 14 Nov 2026 05:18:30 GMT",
             "publishState": "published"
+        },
+        "0.1.3": {
+            "manifest": {
+                "manifestVersion": 2,
+                "id": "io.ixapack.keyconnector",
+                "title": "Key Connector (TEST)",
+                "author": "Ixapack IT",
+                "description": "Key Connector communautaire (acul021) pour Vaultwarden. TEST UNIQUEMENT.",
+                "tagline": "Key Connector Vaultwarden (test)",
+                "version": "0.1.3",
+                "healthCheckPath": "/alive",
+                "httpPort": 8081,
+                "addons": {
+                    "localstorage": {
+                        "sqlite": {
+                            "paths": [
+                                "/app/data/keyconnector.db"
+                            ]
+                        }
+                    }
+                },
+                "memoryLimit": 134217728,
+                "minBoxVersion": "9.1.0",
+                "tags": [
+                    "security",
+                    "test"
+                ],
+                "icon": "manifest/logo.png",
+                "iconUrl": "https://raw.githubusercontent.com/vitetj/key-connector/main/manifest/logo.png",
+                "packagerName": "Jeremie Vitet",
+                "packagerUrl": "https://github.com/vitetj/key-connector",
+                "website": "https://github.com/acul021/key-connector",
+                "changelog": "* 0.1.3 : acul021/key-connector commit 6abca3f",
+                "contactEmail": "jeremie.vitet@ixapack.com",
+                "upstreamVersion": "6abca3f",
+                "mediaLinks": [
+                    "https://raw.githubusercontent.com/vitetj/key-connector/main/manifest/logo.png"
+                ],
+                "forumUrl": "https://github.com/vitetj/key-connector/issues",
+                "documentationUrl": "https://github.com/vitetj/key-connector#readme",
+                "postInstallMessage": "Éditez `/app/data/env` (File manager ou Terminal de l'app), remplacez toutes les valeurs `CHANGEME`, puis redémarrez l'app. Tant que ce n'est pas fait, l'app s'arrête volontairement. Voir le README du dépôt.",
+                "dockerImage": "ghcr.io/vitetj/key-connector:0.1.3"
+            },
+            "creationDate": "Tue, 08 Dec 2026 05:19:25 GMT",
+            "ts": "Tue, 08 Dec 2026 05:19:25 GMT",
+            "publishState": "published"
         }
     }
 }

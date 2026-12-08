@@ -1,5 +1,5 @@
-# Build depuis les sources, commit épinglé (2026-11-14)
-ARG KC_COMMIT=82887e2d1b309b079f0639a44465b76bbfecc524
+# Build depuis les sources, commit épinglé (2026-12-08)
+ARG KC_COMMIT=6abca3f70935ca30f55ea9e1b7a71cedd7c6a180
 
 FROM rust:1-slim AS build
 ARG KC_COMMIT
